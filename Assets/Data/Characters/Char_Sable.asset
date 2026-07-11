@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e76af333360362d4ea6ca1cf18b0bda8, type: 3}
+  m_Name: Char_Sable
+  m_EditorClassIdentifier: 
+  characterId: sable
+  displayName: Sable
+  bio: 
+  maxHP: 95
+  atk: 18
+  def: 4
+  spd: 15
+  portrait: {fileID: 0}
+  battleSprite: {fileID: 0}
+  vnIdleSprite: {fileID: 0}
+  vnTalkSprite: {fileID: 0}
+  animatorController: {fileID: 0}
+  attackSfx: {fileID: 0}
+  hitSfx: {fileID: 0}
+  voiceBarkClip: {fileID: 0}
+  skills:
+  - {fileID: 11400000, guid: ee7cc8d88aa16c147b1ff10d2b56f2e3, type: 2}
+  - {fileID: 11400000, guid: e648fd3395bc01848ba24bbfa9f86a97, type: 2}
